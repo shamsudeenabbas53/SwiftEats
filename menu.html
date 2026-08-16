@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu - SwiftEats</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+
+            <div class="logo">
+                <span>🍴</span> Swift<span>Eats</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="#">Restaurants</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="cart.html">🛒 Cart</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- MENU HEADER -->
+    <main class="menu-page">
+
+        <section class="menu-header">
+
+            <div>
+                <h1>Our <span>Menu</span></h1>
+
+                <p>
+                    Browse a variety of delicious meals<br>
+                    and add your favorite to cart
+                </p>
+            </div>
+
+            <div class="menu-search">
+                <span>🔍</span>
+                <input
+                    type="text"
+                    id="foodSearch"
+                    placeholder="Search for food.....">
+            </div>
+
+        </section>
+
+
+        <!-- MENU CONTENT -->
+        <section class="menu-content">
+
+            <!-- CATEGORIES -->
+            <aside class="categories">
+
+                <h3>Categories</h3>
+
+                <ul>
+                    <li class="selected">All</li>
+                    <li>Popular</li>
+                    <li>🍔 Burgers</li>
+                    <li>🍕 Pizza</li>
+                    <li>🍗 Chicken</li>
+                    <li>🍲 Local dishes</li>
+                    <li>🥤 Drinks</li>
+                    <li>🍰 Dessert</li>
+                </ul>
+
+            </aside>
+
+
+            <!-- MEALS -->
+            <div class="all-meals">
+
+                <div class="meals-heading">
+
+                    <h2>All Meals</h2>
+
+                    <label>
+                        Sort by:
+                        <select>
+                            <option>Popular</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </label>
+
+                </div>
+
+
+                <div class="menu-grid">
+
+                    <!-- JOLLOF RICE -->
+                    <div class="menu-card" data-name="jollof rice and chicken">
+                        <a href="details.html">
+                            <img
+                                src="images/jollof.jpg"
+                                alt="Jollof Rice and Chicken">
+
+                        <div class="menu-card-info">
+
+                            <h3>Jollof Rice and Chicken</h3>
+
+                            <div class="price-row">
+                                <span>₦2,500</span>
+
+                                <button
+                                    onclick="window.location.href='cart.html'">
+                                    Add to cart
+                                </button>
+
+                                <button class="plus-btn">+</button>
+                            </div>
+
+                        </div>
+</a>
+                    </div>
+
+
+                    <!-- SPAGHETTI -->
+                    <div class="menu-card">
+<a href="details.html">
+                        <img
+                            src="images/spaghetti.jpg"
+                            alt="Spaghetti and Meatballs">
+
+                        <div class="menu-card-info">
+
+                            <h3>Spaghetti & Meatballs</h3>
+
+                            <div class="price-row">
+                                <span>₦2,200</span>
+
+                                <button
+                                    onclick="window.location.href='cart.html'">
+                                    Add to cart
+                                </button>
+
+                                <button class="plus-btn">+</button>
+                            </div>
+
+                        </div>
+</a>
+                    </div>
+
+
+                    <!-- BEEF SHAWARMA -->
+                    <div class="menu-card">
+<a href="details.html">
+                        <img
+                            src="images/Beef shawarma.jpg"
+                            alt="Beef Shawarma">
+
+                        <div class="menu-card-info">
+
+                            <h3>Beef Shawarma</h3>
+
+                            <div class="price-row">
+                                <span>₦1,200</span>
+
+                                <button
+                                    onclick="window.location.href='cart.html'">
+                                    Add to cart
+                                </button>
+
+                                <button class="plus-btn">+</button>
+                            </div>
+
+                        </div>
+</a>
+                    </div>
+
+
+                    <!-- BEEF BURGER -->
+                    <div class="menu-card">
+<a href="details.html">
+                        <img
+                            src="images/Beef burger.jpg"
+                            alt="Beef Burger">
+
+                        <div class="menu-card-info">
+
+                            <h3>Beef Burger</h3>
+
+                            <div class="price-row">
+                                <span>₦2,500</span>
+
+                                <button
+                                    onclick="window.location.href='cart.html'">
+                                    Add to cart
+                                </button>
+
+                                <button class="plus-btn">+</button>
+                            </div>
+
+                        </div>
+</a>
+                    </div>
+
+
+                    <!-- PEPPER SOUP -->
+                    <div class="menu-card">
+<a href="details.html">
+                        <img
+                            src="images/pepper-soup.jpg"
+                            alt="Pepper Soup">
+
+                        <div class="menu-card-info">
+
+                            <h3>Pepper Soup</h3>
+
+                            <div class="price-row">
+                                <span>₦1,800</span>
+
+                                <button
+                                    onclick="window.location.href='cart.html'">
+                                    Add to cart
+                                </button>
+
+                                <button class="plus-btn">+</button>
+                            </div>
+
+                        </div>
+</a>
+                    </div>
+
+
+                    <!-- FRIED RICE -->
+                    <div class="menu-card">
+<a href="details.html">
+                        <img
+                            src="images/fried-rice.jpg"
+                            alt="Fried Rice">
+
+                        <div class="menu-card-info">
+
+                            <h3>Fried Rice</h3>
+
+                            <div class="price-row">
+                                <span>₦2,000</span>
+
+                                <button
+                                    onclick="window.location.href='cart.html'">
+                                    Add to cart
+                                </button>
+
+                                <button class="plus-btn">+</button>
+                            </div>
+
+                        </div>
+
+                    </div>
+</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - SwiftEats</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+        <nav>
+            <div class="logo">
+                <span>🍴</span> Swift<span>Eats</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="#">Restaurants</a></li>
+                <li><a href="#">Contact</a></li>
+                <li>
+    <a href="cart.html" class="cart">
+        🛒 Cart <span class="cart-count">2</span>
+    </a>
+</li>
+            </ul>
+        </nav>
+    </header>
+    <main class="cart-page">
+<div class="cart-heading">
+
+    <div class="cart-title">
+        <h1>🛒 Shopping Cart</h1>
+        <p>Review your items and proceed to checkout</p>        
+    </div>
+    
+</div>
+    <d<div class="cart-content">
+
+    <div class="cart-items">
+
+        <!-- Jollof Rice -->
+        <div class="cart-item">
+            <img src="images/jollof.jpg" alt="Jollof Rice and Chicken">
+
+            <div class="cart-item-info">
+                <h3>Jollof Rice & Chicken</h3>
+                <p class="cart-price">₦2,500</p>
+            </div>
+
+            <div class="cart-actions">
+                <div class="cart-quantity">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+
+                <button class="remove-item">🗑️ Remove</button>
+            </div>
+        </div>
+
+
+        <!-- Spaghetti -->
+        <div class="cart-item">
+            <img src="images/spaghetti.jpg" alt="Spaghetti and Meatballs">
+
+            <div class="cart-item-info">
+                <h3>Spaghetti & Meatballs</h3>
+                <p class="cart-price">₦2,200</p>
+            </div>
+
+            <div class="cart-actions">
+                <div class="cart-quantity">
+                    <button>-</button>
+                    <span>2</span>
+                    <button>+</button>
+                </div>
+
+                <button class="remove-item">🗑️ Remove</button>
+            </div>
+        </div>
+
+
+        <!-- Continue Shopping -->
+        <a href="index.html" class="continue-shopping">
+            ← Continue shopping
+        </a>
+
+    </div>
+
+
+    <!-- ORDER SUMMARY -->
+    <div class="cart-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+            <span>Sub total</span>
+            <strong>₦6,900</strong>
+        </div>
+
+        <div class="summary-row">
+            <span>Delivery fee</span>
+            <strong>₦500</strong>
+        </div>
+
+        <div class="summary-total">
+            <span>Total</span>
+            <strong>₦7,400</strong>
+        </div>
+
+        <div class="delivery-info">
+            🚚
+            <span>
+                Delivery fee is based on<br>
+                your delivery location
+            </span>
+        </div>
+
+        <a href="checkout.html" class="checkout-btn">
+    Proceed to Checkout →
+</a>
+
+        <p class="secure-checkout">
+            🛡️ Secure checkout
+        </p>
+
+    </div>
+
+</div>
+    
+</a>
+</div>
+
+</div>
+
+</main>
+<section class="cart-features">
+
+    <div class="cart-feature">
+        <div class="feature-icon">🚚</div>
+        <div>
+            <h3>Fast Delivery</h3>
+            <p>Get your food delivered quickly</p>
+        </div>
+    </div>
+
+    <div class="cart-feature">
+        <div class="feature-icon">🔒</div>
+        <div>
+            <h3>Secure Payment</h3>
+            <p>Safe and secure payments</p>
+        </div>
+    </div>
+
+    <div class="cart-feature">
+        <div class="feature-icon">🎧</div>
+        <div>
+            <h3>24/7 Support</h3>
+            <p>We're here to help anytime</p>
+        </div>
+    </div>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
